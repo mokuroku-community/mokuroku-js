@@ -22,7 +22,7 @@ jobs:
 
       - name: Version or Publish
         id: changesets
-        uses: changesets/action@v1
+        uses: changesets/action@v2.2.0
         with:
           version: pnpm version-packages
           publish: pnpm release
