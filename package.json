@@ -7,7 +7,7 @@
     "url": "https://github.com/mokuroku-community/mokuroku-js"
   },
   "private": true,
-  "packageManager": "pnpm@10.34.5",
+  "packageManager": "pnpm@12.30.1",
   "type": "module",
   "scripts": {
     "build": "turbo run build",
