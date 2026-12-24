@@ -52,7 +52,7 @@
     "testcontainers": "11.14.0",
     "tsup": "catalog:",
     "typescript": "catalog:",
-    "vitest": "4.1.11"
+    "vitest": "5.1.2"
   },
   "peerDependenciesMeta": {
     "ioredis": {
