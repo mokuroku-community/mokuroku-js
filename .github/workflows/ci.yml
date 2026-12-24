@@ -158,7 +158,7 @@ jobs:
         run: pnpm verify:packed "$RUNNER_TEMP/mokuroku-prep"
       - name: Upload preparation artifacts and receipts
         if: always() && steps.prep.outputs.sha != ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: mokuroku-prep-${{ steps.prep.outputs.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
           path: ${{ runner.temp }}/mokuroku-prep/
