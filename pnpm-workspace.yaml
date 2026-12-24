@@ -3,5 +3,5 @@ packages:
 
 catalog:
   typescript: ^5.4.0
-  tsup: 8.5.1
+  tsup: 9.0.0
   "@biomejs/biome": 2.4.14
