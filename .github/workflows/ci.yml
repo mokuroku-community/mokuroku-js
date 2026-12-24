@@ -46,7 +46,7 @@ jobs:
     outputs:
       sha: ${{ steps.source.outputs.sha }}
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
           ref: ${{ github.event_name == 'workflow_dispatch' && inputs.branch || github.sha }}
@@ -59,7 +59,7 @@ jobs:
     needs: source
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
           ref: ${{ needs.source.outputs.sha }}
@@ -82,7 +82,7 @@ jobs:
       matrix:
         bullmq: ["5.16.0", "6.3.11", "^5.16.0", "^6.3.11"]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
           ref: ${{ needs.source.outputs.sha }}
@@ -130,7 +130,7 @@ jobs:
     needs: source
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
           ref: ${{ needs.source.outputs.sha }}
@@ -143,7 +143,7 @@ jobs:
     needs: [source, test, bullmq-compat, lint]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
           ref: ${{ needs.source.outputs.sha }}
