@@ -47,12 +47,12 @@
   },
   "devDependencies": {
     "@testcontainers/redis": "11.14.0",
-    "bullmq": "5.16.0",
+    "bullmq": "5.81.6",
     "ioredis": "5.11.1",
     "testcontainers": "11.14.0",
     "tsup": "catalog:",
     "typescript": "catalog:",
-    "vitest": "4.1.11"
+    "vitest": "4.1.12"
   },
   "peerDependenciesMeta": {
     "ioredis": {
