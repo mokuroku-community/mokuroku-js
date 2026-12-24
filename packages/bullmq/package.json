@@ -46,10 +46,10 @@
     "ioredis": "^5.0.0"
   },
   "devDependencies": {
-    "@testcontainers/redis": "11.14.0",
+    "@testcontainers/redis": "12.2.3",
     "bullmq": "5.16.0",
     "ioredis": "5.11.1",
-    "testcontainers": "11.14.0",
+    "testcontainers": "12.2.3",
     "tsup": "catalog:",
     "typescript": "catalog:",
     "vitest": "4.1.11"
