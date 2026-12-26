@@ -47,7 +47,7 @@
   },
   "devDependencies": {
     "@testcontainers/redis": "11.14.0",
-    "bullmq": "5.16.0",
+    "bullmq": "6.9.0",
     "ioredis": "5.11.1",
     "testcontainers": "11.14.0",
     "tsup": "catalog:",
